@@ -7,6 +7,12 @@
 
 use std::path::PathBuf;
 
+fn home_dir() -> PathBuf {
+    std::env::var_os("HOME")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("/tmp"))
+}
+
 /// Writer configuration
 #[derive(Debug, Clone)]
 pub struct WriterConfig {
@@ -17,7 +23,7 @@ pub struct WriterConfig {
 impl Default for WriterConfig {
     fn default() -> Self {
         Self {
-            config_path: PathBuf::from("~/.config/libreoffice/4/user"),
+            config_path: home_dir().join(".config/libreoffice/4/user"),
             template_path: PathBuf::from("/usr/share/libreoffice/share/template"),
         }
     }
@@ -52,7 +58,7 @@ mod tests {
         let config = WriterConfig::new();
         assert_eq!(
             config.config_path,
-            PathBuf::from("~/.config/libreoffice/4/user")
+            home_dir().join(".config/libreoffice/4/user")
         );
     }
 }
