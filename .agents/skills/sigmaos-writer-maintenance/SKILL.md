@@ -1,6 +1,6 @@
 ---
 name: sigmaos-writer-maintenance
-description: Maintain SigmaOS-writer (component): SigmaOS integration component
+description: "Maintain SigmaOS-writer (component): SigmaOS integration component"
 ---
 
 # SigmaOS-writer Maintenance & Parity Skill
