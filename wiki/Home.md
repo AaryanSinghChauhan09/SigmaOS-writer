@@ -1,6 +1,6 @@
 # SigmaOS-writer
 
-SigmaOS integration component
+SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library.
 
 ## Overview
 
