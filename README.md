@@ -1,26 +1,34 @@
 # SigmaOS-writer
 
-SigmaOS integration component.
+> SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library
 
-## Features
+Word-processor integration for SigmaOS: template management, launch/status
+helpers, and version reporting for the writer component.
 
-- Configuration management
+## Details
+
+- **Kind:** binary + library (`SigmaOS-writer` / `SigmaOS_writer`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-writer <launch|status|version|templates>
+sigmaos-writer --help
+```
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-office](https://github.com/AaryanSinghChauhan09/SigmaOS-office)
+- [SigmaOS-impress](https://github.com/AaryanSinghChauhan09/SigmaOS-impress)
