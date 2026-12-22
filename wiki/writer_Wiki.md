@@ -6,7 +6,7 @@ SigmaOS integration component
 
 SigmaOS-writer is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-writer`
 
 **Depends on:** (none)
 

@@ -4,5 +4,9 @@ kind = "component"
 version = "0.1.0"
 description = "SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library"
 
+[contract]
+provides = ["sigmaos-writer"]
+depends_on = []
+
 [maturity]
 status = "implemented"
