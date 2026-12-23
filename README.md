@@ -1,6 +1,6 @@
 # SigmaOS-writer
 
-> SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library
+> Front-end over the `SigmaOS_writer` integration library
 
 Word-processor integration for SigmaOS: template management, launch/status
 helpers, and version reporting for the writer component.

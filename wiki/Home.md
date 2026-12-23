@@ -1,10 +1,10 @@
 # SigmaOS-writer
 
-SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library.
+Front-end over the `SigmaOS_writer` integration library.
 
 ## Overview
 
-`SigmaOS-writer` — SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library. It follows the fleet-wide
+`SigmaOS-writer` — Front-end over the `SigmaOS_writer` integration library. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
