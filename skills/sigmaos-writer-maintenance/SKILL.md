@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-writer` code, tests, manifests, or do
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-writer" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
